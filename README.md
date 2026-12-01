@@ -4,7 +4,7 @@ A deep-learning project that classifies multispectral remote-sensing images into
 
 The model accepts 14-channel HDF5 imagery and is deployed through a Streamlit application.
 
-**Live Demo:** https://landslide-classfier.streamlit.app
+**Live Demo:** https://landslide-classifier.streamlit.app
 
 **GitHub:** https://github.com/prathamshree98-maker/landslide-classifier
 
