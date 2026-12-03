@@ -1,6 +1,6 @@
 # Landslide Classification Using Multispectral Data
 
-A deep-learning project that classifies multispectral remote-sensing images into **Landslide** and **No Landslide** categories using a modified ResNet18 model.
+A deep-learning project that classifies multispectral remote-sensing images into **Landslide** and **No Landslide** categories using a modified ResNet18 model. 
 
 The model accepts 14-channel HDF5 imagery and is deployed through a Streamlit application.
 
@@ -32,8 +32,8 @@ The original ResNet18 architecture expects three-channel RGB images. I modified 
 The dataset contains image and mask data stored in HDF5 files. Masks are used to generate image-level labels. A mask pixel-sum threshold greater than 100 determines the positive landslide class.
 
 **Classes:**
-- `0` – No Landslide
-- `1` – Landslide
+- 0 – No Landslide
+- 1 – Landslide
 
 **Reported training accuracy:** 92.5%
 
@@ -92,7 +92,7 @@ streamlit run app.py
 ## Limitations
 
 - The model performs image-level binary classification, not pixel-level segmentation.
-- Input files must follow the expected 14-channel HDF5 format.
+- Input files must follow the expected 14-channel HDF5 format.  
 - Predictions are intended for demonstration and experimentation, not real-world landslide warning systems.
 
 ## Author
